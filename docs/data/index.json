@@ -186,7 +186,7 @@
   "2026-12-10": 58,
   "2026-12-11": 72,
   "2026-12-14": 77,
-  "2026-12-15": 48
+  "2026-12-15": 121
  },
  "deepread": {
   "read": {
@@ -11056,6 +11056,119 @@
    "requests": 108,
    "run_at": "2026-12-15T10:10:08+00:00",
    "start": "2026-12-11"
+  },
+  {
+   "end": "2026-12-16",
+   "items_found": 198,
+   "items_new": 73,
+   "kind": "daily",
+   "reports": [
+    {
+     "agencies": {
+      "cfpb": "ok",
+      "dol": "ok",
+      "epa": "ok",
+      "fcc": "ok",
+      "fda": "ok",
+      "ferc": "ok",
+      "ftc": "ok",
+      "hhs": "ok",
+      "nlrb": "ok",
+      "president": "ok",
+      "sec": "ok"
+     },
+     "detail": "",
+     "label": "Federal Register",
+     "source": "federal_register",
+     "status": "ok"
+    },
+    {
+     "agencies": {
+      "cfpb": "ok",
+      "dol": "ok",
+      "epa": "ok",
+      "fcc": "ok",
+      "fda": "ok",
+      "ferc": "ok",
+      "ftc": "ok",
+      "hhs": "ok",
+      "nlrb": "ok",
+      "sec": "ok"
+     },
+     "detail": "",
+     "label": "Regulations.gov",
+     "source": "regulations_gov",
+     "status": "ok"
+    },
+    {
+     "agencies": {
+      "sec": "ok"
+     },
+     "detail": "",
+     "label": "SEC litigation releases (federal court actions)",
+     "source": "sec_litigation",
+     "status": "ok"
+    },
+    {
+     "agencies": {
+      "sec": "ok"
+     },
+     "detail": "",
+     "label": "SEC administrative proceedings (in-house)",
+     "source": "sec_admin",
+     "status": "ok"
+    },
+    {
+     "agencies": {
+      "fda": "ok"
+     },
+     "detail": "",
+     "kind": "api",
+     "label": "openFDA recall enforcement reports",
+     "source": "openfda",
+     "status": "ok"
+    },
+    {
+     "agencies": {
+      "nlrb": "ok"
+     },
+     "detail": "Only announcements that describe an action (charges, settlements, orders, penalties, and similar) are kept.",
+     "kind": "agency_website",
+     "label": "NLRB press releases",
+     "source": "nlrb_press",
+     "status": "ok"
+    },
+    {
+     "agencies": {
+      "fda": "ok"
+     },
+     "detail": "Only announcements that describe an action (charges, settlements, orders, penalties, and similar) are kept.",
+     "kind": "agency_website",
+     "label": "FDA press releases",
+     "source": "fda_press",
+     "status": "ok"
+    },
+    {
+     "agencies": {
+      "cfpb": "ok"
+     },
+     "detail": "Only announcements that describe an action (charges, settlements, orders, penalties, and similar) are kept.",
+     "kind": "agency_website",
+     "label": "CFPB newsroom (enforcement announcements)",
+     "source": "cfpb_newsroom",
+     "status": "ok"
+    },
+    {
+     "agencies": {},
+     "detail": "1 documents matched legal-term searches (60 requests); 0 documents read in full",
+     "label": "Federal Register full text",
+     "source": "federal_register_fulltext",
+     "status": "ok"
+    }
+   ],
+   "requests": 104,
+   "run_at": "2026-12-16T06:00:12+00:00",
+   "start": "2026-12-12"
   }
  ],
  "schema": 3,
@@ -11132,68 +11245,68 @@
  },
  "sources": {
   "cfpb_newsroom": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "CFPB newsroom (enforcement announcements)",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
    "last_detail": "Only announcements that describe an action (charges, settlements, orders, penalties, and similar) are kept.",
    "last_status": "ok"
   },
   "fda_press": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "FDA press releases",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
    "last_detail": "Only announcements that describe an action (charges, settlements, orders, penalties, and similar) are kept.",
    "last_status": "ok"
   },
   "federal_register": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "Federal Register",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
    "last_detail": "",
    "last_status": "ok"
   },
   "federal_register_fulltext": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "Federal Register full text",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
-   "last_detail": "5 documents matched legal-term searches (60 requests); 2 documents read in full",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
+   "last_detail": "1 documents matched legal-term searches (60 requests); 0 documents read in full",
    "last_status": "ok"
   },
   "nlrb_press": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "NLRB press releases",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
    "last_detail": "Only announcements that describe an action (charges, settlements, orders, penalties, and similar) are kept.",
    "last_status": "ok"
   },
   "openfda": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "openFDA recall enforcement reports",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
    "last_detail": "",
    "last_status": "ok"
   },
   "regulations_gov": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "Regulations.gov",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
    "last_detail": "",
    "last_status": "ok"
   },
   "sec_admin": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "SEC administrative proceedings (in-house)",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
    "last_detail": "",
    "last_status": "ok"
   },
   "sec_litigation": {
-   "covered_through": "2026-12-15",
+   "covered_through": "2026-12-16",
    "label": "SEC litigation releases (federal court actions)",
-   "last_attempt": "2026-12-15T10:10:08+00:00",
+   "last_attempt": "2026-12-16T06:00:12+00:00",
    "last_detail": "",
    "last_status": "ok"
   }
  },
- "updated_at": "2026-12-15T10:10:08+00:00"
+ "updated_at": "2026-12-16T06:00:12+00:00"
 }
