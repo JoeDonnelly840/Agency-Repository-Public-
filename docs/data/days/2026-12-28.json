@@ -2426,7 +2426,7 @@
     "fcc"
    ],
    "category": "rulemaking",
-   "comments_close": "2027-03-29",
+   "comments_close": "2027-02-26",
    "corporation": null,
    "date": "2026-12-28",
    "date_basis": "published",
@@ -2436,7 +2436,7 @@
     "FCC 26-80",
     "FR ID 384315"
    ],
-   "effective_on": "2027-02-26",
+   "effective_on": null,
    "eo_number": null,
    "first_seen": "2026-12-28T22:42:43+00:00",
    "flags": [
@@ -2455,15 +2455,36 @@
       "major questions"
      ],
      "weighed": []
+    },
+    {
+     "authority": "mathews",
+     "code": "due_process_takings",
+     "elements_found": [
+      "no_process"
+     ],
+     "elements_total": 4,
+     "full_text_elements": [
+      "no_process"
+     ],
+     "group": "rights",
+     "level": 0,
+     "precedent": "open",
+     "structural": false,
+     "triggers": [
+      "ex parte"
+     ],
+     "weighed": []
     }
    ],
    "fr_agency_slugs": [
     "federal-communications-commission"
    ],
    "ft": {
+    "read": "2026-12-29",
     "terms": [
      "major_questions"
-    ]
+    ],
+    "v": 2
    },
    "id": "fr:2026-26380",
    "impact": {
