@@ -3005,6 +3005,26 @@
    "first_seen": "2026-12-30T19:43:19+00:00",
    "flags": [
     {
+     "authority": "west_virginia",
+     "code": "major_questions",
+     "elements_found": [
+      "rule",
+      "significance"
+     ],
+     "elements_total": 4,
+     "full_text_elements": [
+      "significance"
+     ],
+     "group": "structural",
+     "level": 0,
+     "precedent": "open",
+     "structural": true,
+     "triggers": [
+      "industry-wide"
+     ],
+     "weighed": []
+    },
+    {
      "authority": "mathews",
      "code": "due_process_takings",
      "elements_found": [
@@ -3028,9 +3048,11 @@
     "federal-communications-commission"
    ],
    "ft": {
+    "read": "2026-12-31",
     "terms": [
      "due_process"
-    ]
+    ],
+    "v": 2
    },
    "id": "fr:2026-26473",
    "impact": {
@@ -3056,6 +3078,9 @@
    "significant": false,
    "source": "federal_register",
    "source_label": "Federal Register",
+   "statutes": [
+    "cra"
+   ],
    "subcategory": "Final rule",
    "subtype": "",
    "summary": "In this document, the Federal Communications Commission (Commission) adopts rules regarding direct access to numbers by providers of interconnected Voice over Internet Protocol (VoIP) services. Protecting national security interests is a top priority for the Commission and the rules adopted in this Fourth Report and Order are an important next step in the Commission's efforts to secure the nation's numbering resources against bad actors.",
@@ -3086,17 +3111,20 @@
      "authority": "mathews",
      "code": "due_process_takings",
      "elements_found": [
-      "deprivation"
+      "deprivation",
+      "no_process"
      ],
      "elements_total": 4,
      "full_text_elements": [
-      "deprivation"
+      "deprivation",
+      "no_process"
      ],
      "group": "rights",
      "level": 0,
      "precedent": "open",
      "structural": false,
      "triggers": [
+      "ex parte",
       "revocation"
      ],
      "weighed": []
@@ -3106,9 +3134,11 @@
     "federal-communications-commission"
    ],
    "ft": {
+    "read": "2026-12-31",
     "terms": [
      "due_process"
-    ]
+    ],
+    "v": 2
    },
    "id": "fr:2026-26474",
    "impact": {
@@ -3228,12 +3258,14 @@
     "federal-communications-commission"
    ],
    "ft": {
+    "read": "2026-12-31",
     "terms": [
      "due_process",
      "loper_bright",
      "major_questions",
      "nondelegation"
-    ]
+    ],
+    "v": 2
    },
    "id": "fr:2026-26381",
    "impact": {
@@ -3259,6 +3291,9 @@
    "significant": false,
    "source": "federal_register",
    "source_label": "Federal Register",
+   "statutes": [
+    "cra"
+   ],
    "subcategory": "Final rule",
    "subtype": "",
    "summary": "In this document, the Federal Communications Commission (FCC or Commission) adopts a Third Report and Order (Order) that increases the availability of technical options for corrections officials by legalizing non-federal operation of radio frequency jamming solutions in the narrow context of correctional facilities, in compliance with applicable congressional statutes. The Commission facilitates corrections officials' efforts to protect innocent individuals from the ever-growing criminal activity perpetrated by inmates' use of contraband wireless devices, making available another potential tool to combat this ongoing threat.",
